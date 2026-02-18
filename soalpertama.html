@@ -1,0 +1,211 @@
+<!--saya mengerjakan tugas ini sendiri tanpa melakukan kecurangan seperti menggunakan, 
+mendupliaksi kode perogram kode program yang ada. jia saya melakukan kecurangan dalam perngerjaan tugas ini 
+maka saya siap menerima sanksi atau hukuman dari dari dosen mata kuliah dan tuhan / allah  swt -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Entah Apa</title>
+    <style>
+        body {
+            background-color: #4A81AB; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .kertas-container {
+            width: 800px;
+            height: 500px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #E2D800;
+            height: 90px;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lubang-gerigi {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background-image: radial-gradient(circle at 10px 0, #4A81AB 6px, transparent 5.5px);
+            background-size: 20px 20px;
+            background-repeat: repeat-x;
+        }
+
+        .header h2 {
+            margin: 0;
+            margin-top: 10px; 
+            color: #21678A;
+            font-size: 26px;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif; 
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 20px;
+        }
+
+        .content h1 {
+            color: #21678A;
+            font-weight: 500;
+            font-size: 24px;
+            letter-spacing: 1px;
+            margin-bottom: 30px;
+        }
+
+        .form-wrapper {
+            width: 500px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .baris-form {
+            display: flex;
+            gap: 4px;
+            width: 100%;
+        }
+
+        .label-kiri {
+            background-color: #C0E8FB;
+            color: #21678A;
+            width: 140px; 
+            padding: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px 0 0 8px; 
+            font-size: 14px;
+        }
+
+        .input-kanan {
+            background-color: #C0E8FB;
+            flex: 1; 
+            padding: 10px 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 0 8px 8px 0; 
+        }
+
+        .input-kanan input[type="text"], 
+        .input-kanan input[type="password"] {
+            width: 100%;
+            padding: 8px 12px;
+            border: 2px dashed #21678A; 
+            border-radius: 6px;
+            box-sizing: border-box;
+            outline: none;
+            color: #555;
+            font-size: 13px;
+        }
+
+        .baris-penuh {
+            background-color: #C0E8FB;
+            width: 100%; 
+            padding: 10px 20px;
+            border-radius: 8px; 
+            box-sizing: border-box;
+            display: flex;
+            justify-content: flex-end; 
+            align-items: center;
+            color: #21678A;
+            font-size: 13px;
+        }
+
+        .baris-penuh label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .baris-penuh input[type="checkbox"] {
+            margin-right: 6px;
+        }
+
+        button {
+            background-color: #6DA9C8; 
+            color: white;
+            border: none;
+            padding: 8px 24px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        button:hover {
+            background-color: #21678A;
+        }
+    </style>
+</head>
+<body>
+
+<div class="kertas-container">
+    <div class="header">
+        <div class="lubang-gerigi"></div>
+        <h2>Soal Pertama :)</h2>
+    </div>
+
+    <div class="content">
+        <h1>Formulir Entah Apa</h1>
+
+        <div class="form-wrapper">
+            
+            <div class="baris-form">
+                <div class="label-kiri">Username</div>
+                <div class="input-kanan">
+                    <input type="text" placeholder="Username">
+                </div>
+            </div>
+
+            <div class="baris-form">
+                <div class="label-kiri">Password</div>
+                <div class="input-kanan">
+                    <input type="password" placeholder="Password">
+                </div>
+            </div>
+
+            <div class="baris-form">
+                <div class="label-kiri">Verification Code</div>
+                <div class="input-kanan">
+                    <input type="text" placeholder="Isi kode anda">
+                </div>
+            </div>
+
+            <div class="baris-penuh">
+                <label><input type="checkbox"> Remember Me</label>
+            </div>
+
+            <div class="baris-penuh">
+                <a href ="index.html">
+                <button type="submit">Submit</button>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

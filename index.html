@@ -1,0 +1,234 @@
+<!--saya mengerjakan tugas ini sendiri tanpa melakukan kecurangan seperti menggunakan, 
+mendupliaksi kode perogram kode program yang ada. jia saya melakukan kecurangan dalam perngerjaan tugas ini 
+maka saya siap menerima sanksi atau hukuman dari dari dosen mata kuliah dan tuhan / allah  swt -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soal Pertama</title>
+    <style>
+        body {
+            background-color: #4D83AA; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .kertas-container {
+            width: 800px;
+            display: flex;
+            flex-direction: column;
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2));
+            margin: 40px 0;
+        }
+
+        .header {
+            background-color: #E2D800;
+            width: 100%;
+            height: 90px;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .lubang-gerigi {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background-image: radial-gradient(circle at 10px 0, #4D83AA 5px, transparent 5.5px);
+            background-size: 20px 20px;
+            background-repeat: repeat-x;
+        }
+
+        .header h2 {
+            margin: 0;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            color: #032152;
+            font-size: 28px;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+        }
+
+        .content-wrapper {
+            display: flex;
+            align-items: flex-start; 
+            width: 100%;
+        }
+
+        .sidebar {
+            width: 300px;
+            background-color: white;
+            box-sizing: border-box;
+            padding: 30px;
+            border-right: 2px dotted #032152;
+            border-radius: 0 0 0 8px;
+        }
+
+        .sidebar h3 {
+            color: #032152;
+            font-size: 20px;
+            font-weight: 500;
+            margin: 0 0 15px 0;
+            padding-bottom: 5px;
+            border-bottom: 2px dotted #032152;
+        }
+
+        .menu-links {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 40px 0;
+            line-height: 1.6;
+        }
+
+        .menu-links a {
+            text-decoration: none;
+            color: #4D83AA; 
+            font-size: 14px;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .search-box input {
+            width: 150px;
+            padding: 4px 6px;
+            border: 1px solid #ccc;
+            border-radius: 2px;
+            font-size: 12px;
+            color: #999;
+        }
+
+        .search-box button {
+            padding: 3px 10px;
+            border: 1px solid #999;
+            background: linear-gradient(to bottom, #f0f0f0, #dcdcdc);
+            cursor: pointer;
+            font-size: 12px;
+            border-radius: 3px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .main-content {
+            width: 500px;
+            background-color: white;
+            box-sizing: border-box;
+            padding: 30px 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+            min-height: 450px;
+            border-radius: 0 0 8px 8px;
+        }
+
+        .main-content h1 {
+            color: #032152;
+            font-weight: normal;
+            font-size: 26px;
+            margin-top: 0;
+            margin-bottom: 30px;
+            align-self: flex-start; 
+            letter-spacing: 1px;
+        }
+
+        table {
+            width: 85%; 
+            border-collapse: collapse;
+            background-color: #9CBCD0;
+            border: 2px solid #032152; 
+            text-align: center;
+        }
+
+        th {
+            color: #032152;
+            font-weight: 500;
+            padding: 12px 10px;
+            font-size: 14px;
+        }
+
+        td {
+            color: white; 
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        .table-footer td {
+            background-color: white;
+            color: #032152;
+            border-top: 2px solid #032152;
+            padding: 10px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="kertas-container">
+    <div class="header">
+        <div class="lubang-gerigi"></div>
+        <h2>Soal Pertama :)</h2>
+    </div>
+
+    <div class="content-wrapper">
+        
+        <div class="sidebar">
+            <h3>Menu</h3>
+            <ul class="menu-links">
+                <li><a href="soalpertama.html">Soal Pertama</a></li>
+                <li><a href="...">Soal Kedua</a></li>
+            </ul>
+
+            <h3>Search</h3>
+            <div class="search-box">
+                <input type="text" placeholder="Search this web">
+                <button type="button">GO!</button>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <h1>Tabel Sesuatu</h1>
+
+            <table>
+                <tr>
+                    <th>No</th>
+                    <th>Huruf</th>
+                    <th>Keterangan</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>A</td>
+                    <td>Pertama</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>B</td>
+                    <td>Kedua</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>C</td>
+                    <td>Ketiga</td>
+                </tr>
+                <tr class="table-footer">
+                    <td colspan="3">Data di atas adalah data fiktif</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
