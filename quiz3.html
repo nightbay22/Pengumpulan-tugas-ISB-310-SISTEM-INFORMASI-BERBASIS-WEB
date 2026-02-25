@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Counter Session Storage</title>
+</head>
+<body>
+
+    <button onclick="clickCounter()" type="button">Click me!</button>
+
+    <div id="result"></div>
+
+    <p>Click the button to see the counter increase.</p>
+    <p>Close the browser tab (or window), and try again, and the counter is reset.</p>
+
+    <script>
+        // Fungsi untuk menghitung klik
+        function clickCounter() {
+            if (sessionStorage.clickcount) {
+                sessionStorage.clickcount = Number(sessionStorage.clickcount) + 1;
+            } else {
+                sessionStorage.clickcount = 1;
+            }
+            displayResult();
+        }
+
+        // Fungsi untuk menampilkan hasil di layar
+        function displayResult() {
+            if (sessionStorage.clickcount) {
+                document.getElementById("result").innerHTML = 
+                    "<p>You have clicked the button " + sessionStorage.clickcount + " time(s) in this session.</p>";
+            }
+        }
+
+        // Menampilkan data saat halaman di-refresh (jika session masih ada)
+        window.onload = displayResult;
+    </script>
+
+</body>
+</html>
