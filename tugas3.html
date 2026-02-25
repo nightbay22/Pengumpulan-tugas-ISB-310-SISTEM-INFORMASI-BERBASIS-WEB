@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preferensi Warna</title>
+    <style>
+        body {
+            /* Warna default awal sesuai gambar */
+            background-color: #3b639a; 
+            color: #d10000; 
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 20px;
+            height: 100vh;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        fieldset {
+            border: 2px solid #ccc;
+            padding: 20px;
+            width: 80%;
+            margin-bottom: 10px;
+        }
+
+        legend {
+            font-size: 1.2em;
+            padding: 0 5px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            font-size: 1.2em;
+            display: flex;
+            align-items: center;
+        }
+
+        .form-group label {
+            margin-right: 10px;
+            min-width: 200px;
+        }
+
+        input[type="color"] {
+            width: 60px;
+            height: 35px;
+            border: 3px solid #ccc;
+            padding: 0;
+            background: none;
+            cursor: pointer;
+        }
+
+        button {
+            padding: 5px 15px;
+            font-size: 1em;
+            cursor: pointer;
+            border: 1px solid #999;
+            background-color: #efefef;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Preferensi Warna</h1>
+
+    <fieldset>
+        <legend>Warna</legend>
+        
+        <div class="form-group">
+            <label for="bgColor">1. Warna latarbelakang</label>
+            <input type="color" id="bgColor" value="#3b639a">
+        </div>
+
+        <div class="form-group">
+            <label for="textColor">2. Warna teks</label>
+            <input type="color" id="textColor" value="#d10000">
+        </div>
+
+    </fieldset>
+
+    <button id="btnSimpan">Simpan</button>
+
+    <script>
+        const bgColorInput = document.getElementById('bgColor');
+        const textColorInput = document.getElementById('textColor');
+        const btnSimpan = document.getElementById('btnSimpan');
+
+        btnSimpan.addEventListener('click', function() {
+            // Mengubah warna background dan teks pada body saat tombol disimpan diklik
+            document.body.style.backgroundColor = bgColorInput.value;
+            document.body.style.color = textColorInput.value;
+        });
+    </script>
+
+</body>
+</html>
